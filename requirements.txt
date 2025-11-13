@@ -1,0 +1,10 @@
+flask
+pandas
+plotly
+chardet
+SQLAlchemy
+mysql-connector-python
+numpy
+werkzeug
+gunicorn
+statsmodels
